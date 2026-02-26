@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Cumpleaños Amor - Galería Interactiva</title>
+    <style>
+        :root {
+            --bg-color: #fff0f3;
+            --primary-color: #ff4d6d;
+            --secondary-color: #ff758f;
+            --text-color: #ffffff;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            text-align: center;
+            font-size: 2.5rem;
+        }
+
+        /* Cuadrícula de 20 campos */
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 20px;
+            width: 90%;
+            max-width: 1200px;
+        }
+
+        /* Estructura de la Carta */
+        .card {
+            aspect-ratio: 3 / 4;
+            perspective: 1000px;
+            cursor: pointer;
+        }
+
+        .card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+            transform-style: preserve-3d;
+        }
+
+        /* Efecto al hacer clic o hover */
+        .card:active .card-inner, .card:hover .card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .card-front, .card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            backface-visibility: hidden;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Parte de adelante: La foto */
+        .card-front {
+            background-color: #ddd;
+        }
+
+        .card-front img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Parte de atrás: El mensaje */
+        .card-back {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: var(--text-color);
+            transform: rotateY(180deg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            text-align: center;
+            font-size: 1rem;
+            font-weight: 500;
+            border: 2px solid white;
+            box-sizing: border-box;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>✨ Para la mejor co-autora de mi vida ✨</h1>
+
+    <div class="music-player">
+        <audio controls autoplay loop>
+            <source src="./cancion/Diomedes Díaz - Tu Cumpleaños (Letra Oficial) [YJ84U_30GRM].mp3" type="audio/mpeg">
+            Tu navegador no soporta el elemento de audio.
+        </audio>
+    </div>
+
+    <div class="gallery-container">
+        
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/1.jpg.jpeg" alt="Foto 1"></div>
+                <div class="card-back">Hoy quiero desearte un feliz cumpleaños mi amor ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/2.jpg.jpeg" alt="Foto 2"></div>
+                <div class="card-back">Todos los dias doy gracias a la vida por haberte conocido ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/3.jpg.jpeg" alt="Foto 3"></div>
+                <div class="card-back">Pues desde el primer momento que te vi supe que habia encontrado ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/4.jpg.jpeg" alt="Foto 4"></div>
+                <div class="card-back">Un gran amor que con el pasar del tiempo ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/5.jpg.jpeg" alt="Foto 5"></div>
+                <div class="card-back">Se convirtio en el amor de mi vida ❤️❤️❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/6.jpg.jpeg" alt="Foto 6"></div>
+                <div class="card-back">Amor te agradezco por tanto... ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/7.jpg.jpeg" alt="Foto 7"></div>
+                <div class="card-back">Has convertido de mi una mejor persona ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/8.jpg.jpeg" alt="Foto 8"></div>
+                <div class="card-back">Me has hecho ver la vida de una manera diferente, ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/9.jpg.jpeg" alt="Foto 9"></div>
+                <div class="card-back">Me has ayudado a crecer mental y profesionalmente ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/10.jpg.jpeg" alt="Foto 10"></div>
+                <div class="card-back">Por ello y muchas cosas mas agradezco siempre a la vida ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/11.jpg.jpeg" alt="Foto 11"></div>
+                <div class="card-back"> Y no podia dejar pasar tu dia desapercibido ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/12.jpg.jpeg" alt="Foto 12"></div>
+                <div class="card-back">Hoy en tu cumpleaños, te deseo lo mas lindo de la vida ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/13.jpg.jpeg" alt="Foto 13"></div>
+                <div class="card-back">Deseo que se cumplan todass tus metas ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/14.jpg.jpeg" alt="Foto 14"></div>
+                <div class="card-back">Todos tus sueños ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/15.jpg.jpeg" alt="Foto 15"></div>
+                <div class="card-back">Admiro mucho la mujer que eres ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/16.jpg.jpeg" alt="Foto 16"></div>
+                <div class="card-back">Una mujer guerrera y muy valiente❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/17.jpg.jpeg" alt="Foto 17"></div>
+                <div class="card-back">Que no le teme a las circustancias de la vida ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/18.jpg.jpeg" alt="Foto 18"></div>
+                <div class="card-back">Mi amor te deseo muchos muchos exitos ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/19.jpg.jpeg" alt="Foto 19"></div>
+                <div class="card-back">Que mi Dios la bendiga siempre y sigas cumpliendo muchos mas años ❤️</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front"><img src="./Mi princesa/20.jpg.jpeg" alt="Foto 20"></div>
+                <div class="card-back">FELIZ CUMPLEAÑOS MI AMOR ❤️</div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        // Truco para intentar el autoplay si el navegador lo bloquea al inicio
+        document.body.addEventListener('click', function() {
+            const audio = document.querySelector('audio');
+            if (audio.paused) {
+                audio.play();
+            }
+        }, { once: true });
+    </script>
+
+</body>
+</html>
